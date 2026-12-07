@@ -1,4 +1,4 @@
-# Wallet-API
+# Wallet
 
 With Java 17 and Maven installed, run `mvn spring-boot:run` from this directory. Run the integration suite with `mvn test`.
 
